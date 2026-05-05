@@ -1,0 +1,160 @@
+.sm-page {
+  padding: 1.25rem 1rem 3rem;
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sm-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.sm-title { font-size: 1.4rem; font-weight: 800; }
+.sm-count {
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+  border-radius: 2rem;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* 폼 */
+.sm-form {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 1rem;
+}
+.sm-form-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.sm-input {
+  padding: 0.6rem 0.75rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.sm-input:focus { border-color: var(--color-primary); }
+.sm-input-num { width: 68px; text-align: center; }
+.sm-input-name { flex: 1; min-width: 100px; }
+.sm-gender-btns { display: flex; gap: 0.3rem; }
+.sm-gender-btn {
+  width: 36px; height: 36px;
+  border-radius: 8px;
+  border: 1.5px solid var(--color-border);
+  background: white;
+  font-size: 0.85rem; font-weight: 700;
+  cursor: pointer; transition: all 0.15s;
+}
+.sm-gender-btn.active-남 { background: #eff6ff; border-color: #3b82f6; color: #1d4ed8; }
+.sm-gender-btn.active-여 { background: #fdf2f8; border-color: #ec4899; color: #be185d; }
+.sm-submit-btn {
+  padding: 0.6rem 1.1rem;
+  background: var(--color-primary);
+  color: white; border: none; border-radius: 8px;
+  font-size: 0.9rem; font-weight: 700; cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+.sm-submit-btn:hover { background: #15803d; }
+.sm-cancel-btn {
+  padding: 0.6rem 0.75rem;
+  background: #f1f5f9; color: var(--color-text-muted);
+  border: 1px solid var(--color-border); border-radius: 8px;
+  font-size: 0.9rem; font-weight: 600; cursor: pointer;
+  white-space: nowrap;
+}
+.sm-error { color: #ef4444; font-size: 0.82rem; margin-top: 0.4rem; }
+
+/* 일괄 입력 */
+.sm-bulk-toggle {
+  font-size: 0.85rem; font-weight: 600; color: var(--color-accent);
+  background: none; border: none; cursor: pointer;
+  padding: 0; text-decoration: underline;
+}
+.sm-bulk-inner {
+  background: white; border: 1px solid var(--color-border);
+  border-radius: 12px; padding: 1rem;
+  margin-top: 0.5rem;
+  display: flex; flex-direction: column; gap: 0.75rem;
+}
+.sm-bulk-hint { font-size: 0.82rem; color: var(--color-text-muted); }
+.sm-bulk-hint code { background: #f1f5f9; padding: 0.1rem 0.4rem; border-radius: 4px; }
+.sm-bulk-textarea {
+  width: 100%; padding: 0.6rem; border: 1.5px solid var(--color-border);
+  border-radius: 8px; font-size: 0.9rem; font-family: monospace;
+  resize: vertical; outline: none;
+}
+.sm-bulk-textarea:focus { border-color: var(--color-accent); }
+.sm-bulk-btn {
+  align-self: flex-end;
+  padding: 0.55rem 1.25rem;
+  background: var(--color-accent); color: white;
+  border: none; border-radius: 8px;
+  font-size: 0.9rem; font-weight: 700; cursor: pointer;
+}
+
+/* 학생 목록 */
+.sm-list {
+  background: white; border: 1px solid var(--color-border);
+  border-radius: 14px; overflow: hidden;
+}
+.sm-row {
+  display: flex; align-items: center;
+  padding: 0.6rem 0.9rem;
+  border-bottom: 1px solid var(--color-border);
+  gap: 0.6rem;
+  transition: background 0.12s;
+}
+.sm-row:last-child { border-bottom: none; }
+.sm-row.editing { background: #f0fdf4; }
+.sm-row:hover { background: #f8fafc; }
+.sm-num {
+  width: 32px; font-size: 0.82rem; font-weight: 700;
+  text-align: center;
+}
+.sm-num.sm-gender-남 { color: #1d4ed8; }
+.sm-num.sm-gender-여 { color: #be185d; }
+.sm-name { flex: 1; font-weight: 600; font-size: 0.95rem; }
+.sm-badge {
+  font-size: 0.72rem; font-weight: 700;
+  padding: 0.15rem 0.5rem; border-radius: 2rem;
+}
+.sm-gender-badge-남 { background: #eff6ff; color: #1d4ed8; }
+.sm-gender-badge-여 { background: #fdf2f8; color: #be185d; }
+.sm-actions { display: flex; gap: 0.35rem; }
+.sm-edit-btn, .sm-del-btn {
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px; border: 1px solid; font-size: 0.75rem;
+  font-weight: 700; cursor: pointer; transition: all 0.12s;
+}
+.sm-edit-btn { background: #eff6ff; border-color: #bfdbfe; color: #1d4ed8; }
+.sm-edit-btn:hover { background: #dbeafe; }
+.sm-del-btn { background: #fff1f2; border-color: #fecdd3; color: #e11d48; }
+.sm-del-btn:hover { background: #ffe4e6; }
+
+.sm-delete-all-btn {
+  align-self: center;
+  padding: 0.5rem 1.25rem;
+  background: white; color: #e11d48;
+  border: 1.5px solid #fecdd3; border-radius: 8px;
+  font-size: 0.85rem; font-weight: 700; cursor: pointer;
+  transition: all 0.15s;
+}
+.sm-delete-all-btn:hover { background: #fff1f2; }
+
+.sm-empty {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 0.75rem; padding: 3rem 2rem;
+  color: var(--color-text-muted); text-align: center;
+}
+.sm-empty-icon { font-size: 2.5rem; }
